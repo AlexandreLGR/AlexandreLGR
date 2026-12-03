@@ -7,4 +7,4 @@ Acoustics & vibration engineer (MSc, Honours) at the intersection of NDT, signal
 LinkedIn: https://www.linkedin.com/in/alexandrelaguerre/
 
 ## Projects
-- [ae-source-localization-concrete](https://github.com/AlexandreLGR/ae-source-localization-concrete): acoustic emission source localization in concrete (TDOA), report
+- [AE-Source-Localization-Concrete](https://github.com/AlexandreLGR/ae-source-localization-concrete): acoustic emission source localization in concrete (TDOA), report
