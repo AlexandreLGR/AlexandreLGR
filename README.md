@@ -2,7 +2,7 @@
 
 # Alexandre Laguerre
 
-Acoustics & vibration engineer (MSc, Honours) at the intersection of NDT, signal processing and applied ML. I turn raw acoustic and vibration signals into reliable engineering information, from physical model to validation. Current work: acoustic emission localization in concrete. Open to VIE and roles in Canada, Switzerland, the Netherlands.
+Acoustics, vibration & NVH engineer (MSc, Honours). I measure how vehicles sound and how structures fail: pass-by noise tests on cars and trams (with Université Gustave Eiffel, UMRAE, Lyon), and acoustic emission localization of microcracks in concrete, coded from scratch in Python. I turn raw acoustic and vibration signals into reliable engineering results, from physical model to validation. Field acoustics at AREP Group (SNCF), 2025–2026. Available now for permanent roles in France, open to VIE abroad.
 
 LinkedIn: https://www.linkedin.com/in/alexandrelaguerre/
 
